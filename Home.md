@@ -1,3 +1,3 @@
 Welcome to the RGBPi-Extra wiki!
 
-Script Details
+[Tweaks Details](https://github.com/forkymcforkface/RGBPi-Extra/wiki/Scripts)
