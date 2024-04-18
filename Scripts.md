@@ -1,6 +1,6 @@
 ### Kodi Scripts
 1. **Cody Fix for Xbox Gamepad Issue**
-   - Resolves the issue where the Xbox gamepad fails to function within Cody.
+   - Resolves the issue where the Xbox One gamepad fails to function within Cody.
    
 2. **UI Optimization for CRTs**
    - Enhances the user interface for CRT displays by removing flickering components and unnecessary elements.
@@ -16,7 +16,7 @@
    - Reverts changes made by the boot time improvement script.
    
 6. **Scraper Reset**
-   - Displays actual file names instead of generic ones and corrects file sizes.
+   - Displays actual file names instead of generic ones.
    
 7. **Scraper Reversion**
    - Reverts changes made by the scraper reset script.
@@ -41,7 +41,7 @@
     - Default mode out-of-the-box from OS4.
     
 14. **Retroarch Mode: Super User Mode**
-    - Enables additional options such as screenshots and fast forwarding.
+    - Enables additional Retroarch options.
     
 15. **Retroarch Mode: God Mode**
     - Unlocks all Retroarch menus, providing access to all features.
@@ -49,8 +49,5 @@
 16. **Core Options Optimization**
     - Implements user-recommended optimizations for core options.
     
-17. **Retroarch Configuration Reversion**
-    - Reverts changes made by God Mode or Super User Mode if Retroarch behaves unexpectedly.
-    
-18. **Restore Default Retroarch Options**
+17. **Restore Default Retroarch Options**
     - Resets Retroarch settings to default, restoring initial configurations.
