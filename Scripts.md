@@ -1,6 +1,6 @@
 ### Kodi Scripts
 1. **Kodi Fix for Xbox Gamepad Issue**
-   - Resolves the issue where the Xbox One gamepad fails to function within Cody.
+   - Resolves the issue where the Xbox One gamepad fails to function within Kodi.
    
 2. **UI Optimization for CRTs**
    - Enhances the user interface for CRT displays by removing flickering components and unnecessary elements.
