@@ -10,10 +10,10 @@
    - Enables free play mode for arcade games.
    
 4. **Boot Time Improvement**
-   - Boosts boot time by disabling Bluetooth and unnecessary system components.
+   - Improves boot time by disabling Bluetooth and unnecessary system components.
    
 5. **Boot Time Reversion**
-   - Reverts changes made by the boot time improvement script.
+   - Reverts changes made by the boot time improvement script and re-enables bluetooth.
    
 6. **Scraper Reset**
    - Displays actual file names instead of generic ones.
