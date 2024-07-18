@@ -9,7 +9,7 @@
 ### General Scripts
 
 3. **Enable boot videos**
-   - Changes the boot sequence to allow videos to be played at boot. An RGB-Pi video is included by default. Users can change or add videos to /opt/Rgbpi/UI/mods/boot/videos
+   - Changes the boot sequence to allow videos to be played at boot. An RGB-Pi video is included by default. Users can change or add multiple videos to /opt/Rgbpi/UI/mods/boot/videos . Multiple videos will be randomly played.
 
    - Internet connection is required for this tweaks to be installed since it has to download the video player, the system will reboot automatically when it's finished installing.
    
