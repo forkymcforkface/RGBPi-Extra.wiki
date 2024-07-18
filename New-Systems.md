@@ -1,5 +1,5 @@
 **System Manager**
-Use system manager to install new systems
+- Use system manager to install new systems
 
 
 
