@@ -1,3 +1,8 @@
+**System Manager**
+Use system manager to install new systems
+
+
+
 | System Name                   | Folder       | Supported File Formats                                                                                                      |
 |-------------------------------|--------------|--------------------------------------------------------------------------------------------------------------|
 | Atari 5200                    | atari5200    | .7z .sh .xfd .atr .dcm .cas .bin .a52 .zip .atx .car .rom .com .xex .m3u                                     |
