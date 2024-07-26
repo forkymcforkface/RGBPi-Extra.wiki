@@ -4,7 +4,7 @@ A: Make sure you are using the latest version from this github. Go to settings i
 
 Q: I didn't uninstall rgbpi-extra before reflashing my SD card and now OS4 doesn't work. 
 -----------
-A: Your games.dat has systems in it that are not compatible with stock OS4. Go to your USB drive open the dats folder and delete games.dat, rescan for games.
+A: Your games.dat has systems in it that are not compatible with stock OS4. Go to your USB drive open the dats folder and delete games.dat, rescan for games. Also if you favorited games that come with the additional cores you will need to delete favs.dat or open the file and delete to specific game lines.
 
 Q: I still have issues after uninstalling rgbpi-extra
 -----------
