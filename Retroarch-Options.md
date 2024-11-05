@@ -1,1 +1,1 @@
-1. Retroarch Settings: This part of RGBPi-Extra sets global overrides so they will always be available. More settings can be added to media/usb1/gameconfig/global_overrides.ini 
+1. Retroarch Settings: This part of RGBPi-Extra sets global overrides so they will always be available. More retroarch settings can be added to your /media SD, USB1 USB2, NFSG, NFSL/gameconfig/global_overrides.ini. the ini will be in whatever same root dir you run your roms from.
