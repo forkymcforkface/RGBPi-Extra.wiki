@@ -2,9 +2,9 @@ Q: When I try to update it goes through all the steps but I cant get to the late
 -----------
 A: Make sure you are using the latest version from this github. Go to settings in RGBPi-Extra and remove and reboot, delete the RGBPi-Extra folder and download the installer from this github
 
-Q: I get a black screen when booting OS4 now
+Q: I get a black screen or command line when booting OS4 now
 -----------
-A: sometimes this happens with OS4 in general. Delete all the data files in your dats folder. Backup your favorites if needed. 
+A: sometimes this happens with OS4 in general. Delete all the .dat files in your dats folder. Backup your favorites if needed. 
 
 Q: I still have issues after uninstalling rgbpi-extra
 -----------
